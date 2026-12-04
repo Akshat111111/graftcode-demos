@@ -1,0 +1,12 @@
+source "https://rubygems.org"
+
+# The generated Graft gem, published by Graftcode Gateway to the registry URL
+# shown in Graftcode Vision (http://localhost:8080/GV → RubyGems tab).
+#
+# Install it directly:
+#   gem install graft-rubygems-loyalty-rewards-engine -v "1.0.0" \
+#     --source https://grft.dev/019eb6e2-ef80-7ea0-a331-25e430c3b2e1__graftcode
+#
+# …or via Bundler:
+gem "graft-rubygems-loyalty-rewards-engine", "1.0.0",
+    source: "https://grft.dev/019eb6e2-ef80-7ea0-a331-25e430c3b2e1__graftcode"
